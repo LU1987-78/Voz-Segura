@@ -1,0 +1,209 @@
+<!doctype html>
+
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="utf-8" />
+
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+
+<title>Voz Segura — Protótipo</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="debug">
+
+  <div class="app" id="app">
+
+    <header class="section-header">
+
+      <div class="logo">VS</div>
+
+      <div class="title">
+
+        <div class="name">Voz Segura</div>
+
+        <div class="tag">Ajuda discreta e anônima</div>
+
+      </div>
+
+    </header>
+
+    <main class="hero section-main" role="main">
+
+      <div class="mascot" aria-hidden="true">🦊</div>
+
+      <h2 class="hero-title">Se você estiver em perigo, toque em <strong>"Preciso de ajuda"</strong></h2>
+
+      <button class="big-btn" id="helpBtn">🆘 Preciso de ajuda</button>
+
+      <div class="hero-actions">
+
+        <div class="chat-section">
+
+          <div class="muted-tiny">Se preferir, converse com a assistente</div>
+
+          <div class="chat-list">
+
+            <div class="quick" data-msg="Estou com medo.">Estou com medo.</div>
+
+            <div class="quick" data-msg="Tem um adulto me machucando.">Tem um adulto me machucando.</div>
+
+            <div class="quick" data-msg="Preciso de alguém agora.">Preciso de alguém agora.</div>
+
+          </div>
+
+        </div>
+
+        <div class="spacer"></div>
+
+        <div class="actions-section">
+
+          <div class="muted-tiny">Outras ações</div>
+
+          <div class="actions-list">
+
+            <button class="small-btn" id="formBtn">Denunciar (anônimo)</button>
+
+            <button class="small-btn" id="infoBtn">Sobre pedir ajuda</button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <p class="prototype-note">Este é um protótipo. Em produção você precisará conectar um backend seguro e parcerias locais (Conselho Tutelar, ONGs, telefones de emergência).</p>
+
+    </main>
+
+    <!-- Panic button (discrete) -->
+    <div class="section-panic">
+
+    <div class="panic" title="Tela segura (pânico)">
+      <button id="panicBtn">Tela segura</button>
+    </div>
+    </div>v>
+
+  <</div>
+  </div>
+  <!-- Modal: Denúncia -->
+  <div class="section-modal-form">
+
+  <div class="modal" id="modalForm" aria-hidden="true">
+
+    <div class="card" role="dialog" aria-modal="true" aria-labelledby="formTitle">
+
+      <h3 id="formTitle">Denúncia Anônima</h3>
+
+      <p>Preencha o que conseguir. Não precisa colocar seu nome.</p>
+
+      <div class="field">
+
+        <label class="muted-tiny">O que está acontecendo? (tente descrever)</label>
+
+        <textarea id="desc" placeholder="Ex: Meu pai me bate quando eu falo com ele..."></textarea>
+
+      </div>
+
+      <div class="field">
+
+        <label class="muted-tiny">Quem está fazendo isso? (parentesco)</label>
+
+        <input id="who" placeholder="Ex: pai, vizinho, professor..." />
+
+      </div>
+
+      <div class="field">
+
+        <label class="muted-tiny">Local (cidade/bairro) — opcional</label>
+
+        <input id="where" placeholder="Ex: São Paulo, Centro" />
+
+      </div>
+
+      <div class="field">
+
+        <label class="muted-tiny">Data aproximada — opcional</label>
+
+        <input id="when" placeholder="Ex: Hoje, Ontem, 2025-10-25" />
+
+      </div>
+
+      <div class="modal-actions-row">
+
+        <button class="btn-primary" id="sendBtn">Enviar (simular)</button>
+
+        <button class="btn-ghost" id="downloadBtn">Baixar relatório</button>
+
+      </div>
+
+      <div class="modal-close-row">
+
+        <button class="btn-ghost" id="closeForm">Fechar</button>
+
+      </div>
+
+    </div>
+
+  <</div>
+  </div>
+  <!-- Modal: Info -->
+  <div class="section-modal-info">
+
+  <div class="modal" id="modalInfo" aria-hidden="true">
+
+    <div class="card">
+
+      <h3>Como pedir ajuda</h3>
+
+      <p>Se você estiver em perigo, procure um local seguro e, se possível, ligue para:
+
+      <ul class="info-list">
+
+        <li><strong>Disque 100</strong> (Brasil) — Atendimento a violações de direitos humanos</li>
+
+        <li>Conselho Tutelar local</li>
+
+      </ul>
+
+      </p>
+
+      <div class="modal-actions-row">
+
+        <button class="btn-primary" id="closeInfo">Entendi</button>
+
+      </div>
+
+    </div>
+
+  </div>
+  </div>
+  <!-- Disguise screen (calculator-like) -->>
+  <div class="section-disguise">
+
+  <div class="disguise" id="disguise">
+
+    <div class="calc" role="img" aria-label="Calculadora">
+
+      <div class="screen" id="calcScreen"></div>
+
+      <p>Calculadora</p>
+
+      <p class="calc-note">Código secreto para voltar: digite <strong>000</strong></p>
+
+    </div>
+
+  </div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
+    
